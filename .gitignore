@@ -2,3 +2,4 @@ __pycache__/
 /build/
 /dist/
 /qret_cli_bundle/bundle/
+/qret_cli_bundle/bundle-quri-compiler/

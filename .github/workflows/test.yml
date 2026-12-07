@@ -74,4 +74,4 @@ jobs:
       - name: Run pytest
         env:
           GITHUB_TOKEN: ${{ github.token }}
-        run: pytest -q tests/test_qret_cli_bundle.py
+        run: pytest -q tests
